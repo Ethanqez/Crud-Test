@@ -4,7 +4,7 @@ const pool = createPool({
     host: 'localhost',
     port: '3306',
     user: 'root',
-    password: 'angel123',
+    password: 'izannohayclave_20232212',
     database: 'Prueba01'
 });
 
